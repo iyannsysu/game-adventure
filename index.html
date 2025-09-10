@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Adventure Game</title>
+  <style>
+    body {
+      font-family: monospace;
+      background: black;
+      color: white;
+      padding: 20px;
+    }
+    #game {
+      max-width: 600px;
+      margin: auto;
+    }
+    .choice {
+      display: block;
+      margin: 10px 0;
+      padding: 8px;
+      background: #222;
+      border: 1px solid #555;
+      cursor: pointer;
+    }
+    .choice:hover {
+      background: #444;
+    }
+  </style>
+</head>
+<body>
+  <div id="game">
+    <h1>Adventure Game</h1>
+    <p id="story"></p>
+    <div id="choices"></div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
